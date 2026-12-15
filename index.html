@@ -39,7 +39,7 @@ button,select{font:inherit;min-height:44px;border-radius:10px;cursor:pointer}
   <div class="wrap">
     <div>
       <h1>Jens' Musikkiste</h1>
-      <p>Grunge, Hard Rock, Indie und ein bisschen Geschichte dazu. Viele Quizfragen zu Dingen, die selbst Plattensammler nicht immer wissen. Für die Tage auf dem Sofa.</p>
+      <p>Grunge, Hard Rock, Indie, Bands von Ems und Küste und ein bisschen Geschichte dazu. Viele Quizfragen zu Dingen, die selbst Plattensammler nicht immer wissen. Für die Tage auf dem Sofa.</p>
       <p class="from">Gute Besserung, Jens! Werd schnell wieder fit, die Band braucht dich. Eddy</p>
       <nav aria-label="Bereiche">
         <a href="#quiz">Quiz</a><a href="#namen">Bandnamen</a><a href="#zeit">Zeitstrahl</a><a href="#fakt">Wusstest du?</a>
@@ -92,7 +92,7 @@ button,select{font:inherit;min-height:44px;border-radius:10px;cursor:pointer}
 <section id="quiz">
   <div class="wrap">
     <h2>Das große Quiz</h2>
-    <p>Fünf Runden à acht Fragen. Nach jeder Antwort gibt es die Geschichte dahinter.</p>
+    <p>Sieben Runden, darunter eine mit Bands aus dem Emsland, Ostfriesland und Niedersachsen und eine voller musikalischer Absurditäten. Nach jeder Antwort gibt es die Geschichte dahinter.</p>
     <div class="tabs" role="tablist" aria-label="Quizrunden" id="tabs"></div>
     <div class="qbox" id="qbox" aria-live="polite"></div>
     <p class="best" id="best"></p>
@@ -189,6 +189,28 @@ const R={
 ["Wann fand das erste Wacken Open Air statt?",["1990","1980","1995","2001"],0,"Beim ersten Mal kamen ein paar hundert Leute und es spielten nur lokale Bands. Heute ist es eines der größten Metal-Festivals der Welt."],
 ["Wer gilt als Pionier der Mehrspur-Aufnahme, also mehrere Spuren übereinander?",["Les Paul","Jimi Hendrix","Phil Spector","Brian Wilson"],0,"Les Paul, Namensgeber der Gibson-Gitarre, experimentierte schon in den 1940ern mit übereinander gelegten Aufnahmen. Ohne das gäbe es kein Overdub."]
 ]};
+R["Heimatbands"]=[
+["Aus welcher Emsland-Gemeinde kommt die Indie-Band RAZZ?",["Twist","Lathen","Haren","Sögel"],0,"RAZZ gründete sich 2011 in Twist. Später spielten sie bei Rock am Ring und tourten im Vorprogramm von Kraftklub, Mando Diao und Bloc Party."],
+["Mit welchen Coversongs fing RAZZ als Schülerband an?",["„Where Is My Mind“ (Pixies) und „Song 2“ (Blur)","„Smells Like Teen Spirit“ und „Creep“","„Highway to Hell“ und „Paranoid“","„Wonderwall“ und „Mr. Brightside“"],0,"Das erste Set bestand laut Sänger Niklas Keiser aus Pixies, Blur und drei weiteren Songs. Das erste Konzert mit eigenen Liedern spielten sie 2012 beim Abifestival in Lingen."],
+["Wie heißt das Festival, das auf dem Gelände des Bürgerschützenvereins Lathen stattfindet?",["„Nicht ganz nüchtern“","„Lathen rockt“","„Rock am Kanal“","„Emsland brennt“"],0,"Es fing harmlos im Garten an. 2023 gab es das erste NgN noch privat mit vier Bands, danach wurde es öffentlich. Im Programm stand sogar schon die Kolpingkapelle Lathen."],
+["Welcher Ostfriese spielte ab 1964 als Sänger und Gitarrist in der Beatband „The Rustlers“?",["Otto Waalkes","Karl Dall","Hannes Flesner","Enno Bunger"],0,"Otto aus Emden coverte mit den Rustlers vor allem Beatles-Songs. Seine Ansagen zwischen den Liedern kamen allerdings besser an als die Musik, also wurde er Komiker."],
+["Karl Dall aus Emden gehörte zu Insterburg & Co. Was war an deren Instrumenten besonders?",["Viele waren aus Küchen- und Gartengeräten gebaut","Sie waren alle aus Plastik","Sie spielten nur auf Spielzeuginstrumenten","Alle Instrumente waren geliehen"],0,"Ingo Insterburg baute viele Instrumente selbst, aus umgebauten Küchen-, Garten- und Alltagsgeräten. Das Quartett pflegte die „Kunst des höheren Blödsinns“."],
+["Wo findet das Metal- und Hardcore-Festival „Free For All“ statt?",["In Stapelmoor bei Weener","In Papenburg am Hafen","Auf Borkum","In Aurich am Marktplatz"],0,"2026 lief es dort zum 15. Mal. 2007 stand ein junger Musiker aus Leer auf dem Programm, der später bekannt wurde: Enno Bunger."],
+["Unter welchem Tarnnamen spielte Fury in the Slaughterhouse aus Hannover beim Wacken Open Air?",["Die Beschissenen Sechs","Die Hannoverschen Schlachter","Wacken Fury","Die Pferdeflüsterer"],0,"Die Rockband trat unter diesem Spaßnamen 2019 in Wacken auf und später noch einmal. Der Bandname geht übrigens unter anderem auf die TV-Serie über das Pferd Fury zurück."],
+["Warum heißt die Band Madsen aus dem Wendland so?",["Drei Bandmitglieder sind Brüder mit dem Nachnamen Madsen","Nach einem dänischen Fischkutter","Nach dem Proberaum in einer Mad-Scientist-Garage","Nach einem Film"],0,"Die Brüder stammen aus Prießeck, einem Ortsteil von Clenze. Vorher spielten sie in anderen Bands, ab 2004 hieß das Projekt Madsen."],
+["Was ist „Plattsounds“?",["Ein Bandwettbewerb für Songs auf Plattdeutsch","Ein Plattenladen in Leer","Ein Metal-Festival auf Langeoog","Ein Effektgerät für Gitarren"],0,"Seit 2011 treten dort Nachwuchsbands aus ganz Niedersachsen mit plattdeutschen Texten an, das Finale lief zum Beispiel im Zollhaus Leer."],
+["Welche Band aus Lingen spielt mit drei der heutigen vier Mitglieder schon seit 1982 zusammen?",["Boysox","RAZZ","Fools From Stack","Hurricane Dean"],0,"Die Boysox klingen deshalb immer ein bisschen nach den Achtzigern, nach U2, Simple Minds, The Cure und New Order. Das Rock'n'Popmuseum in Gronau stellt sie vor."]
+];
+R["Absurditäten"]=[
+["Wie lange soll die Aufführung von John Cages Orgelstück „As Slow As Possible“ in Halberstadt dauern?",["639 Jahre, bis 2640","24 Stunden","Ein Jahr","100 Jahre"],0,"Die Aufführung begann 2001. Ein Klangwechsel ist ein Ereignis, zu dem Leute anreisen. Manche Töne klingen jahrelang."],
+["Warum verlangten Van Halen im Vertrag eine Schale M&Ms ohne braune?",["Als Test, ob der Veranstalter den Vertrag genau gelesen hatte","Weil der Sänger allergisch war","Als Aberglaube","Aus Protest gegen den Hersteller"],0,"Fanden sie braune M&Ms, prüften sie die ganze Bühnentechnik nach. Wer das Kleingedruckte übersieht, hat vielleicht auch bei Strom und Statik geschlampt."],
+["Was passierte 1976 beim Fotoshooting für Pink Floyds „Animals“?",["Ein riesiges aufblasbares Schwein riss sich los und flog über London","Die Battersea Power Station fiel aus","Ein Sturm zerfetzte die Kulisse","Die Band kam zu spät und wurde ausgesperrt"],0,"Das Schwein trieb davon, der Luftverkehr in Heathrow wurde gewarnt. Es landete schließlich auf einem Feld in Kent."],
+["Was machte das Duo The KLF 1994 auf der schottischen Insel Jura?",["Es verbrannte eine Million Pfund in bar","Es gab ein Konzert für Schafe","Es versenkte seine Instrumente im Meer","Es nahm ein Album in einer Höhle auf"],0,"Die Musiker verbrannten ihr eigenes Geld und filmten dabei. Warum genau, konnten sie selbst später nicht schlüssig erklären."],
+["Auf welchem Computer komponierte Brian Eno den Startklang von Windows 95?",["Auf einem Apple Mac","Auf einem Windows-PC","Auf einem Commodore 64","Auf einer Schreibmaschine mit Synthesizer"],0,"Eno erzählte später, er habe nie einen PC benutzt. Für die rund drei Sekunden lieferte er dutzende Entwürfe."],
+["Was ist am Ende von „Sgt. Pepper's Lonely Hearts Club Band“ für Hunde eingebaut?",["Ein sehr hoher Ton, den Menschen kaum hören","Ein Bellen von Paul McCartneys Hund","Eine Hundepfeife im Refrain","Ein Knurren rückwärts abgespielt"],0,"Die Beatles legten einen Ton um 15 Kilohertz in die Auslaufrille. Viele Erwachsene hören ihn nicht, Hunde schon."],
+["Was ist Bruce Dickinson von Iron Maiden außer Sänger noch?",["Linienpilot, er flog die Band im eigenen Jumbo-Jet","Bürgermeister einer Kleinstadt","Profi-Golfer","Schiffskoch"],0,"Er flog die Band mit der Boeing 747 „Ed Force One“ um die Welt. Außerdem ist er Fechter auf hohem Niveau."],
+["Was tat Dave Grohl 2015, nachdem er sich in Göteborg auf der Bühne das Bein gebrochen hatte?",["Er spielte die Tour auf einem selbst entworfenen Thron weiter","Er sagte die Tour komplett ab","Er ließ sich von einem Fan vertreten","Er spielte nur noch Schlagzeug"],0,"Nach dem Sturz kam er zurück und spielte die Show im Sitzen zu Ende, während ein Sanitäter sein Bein hielt. Für die restliche Tour entwarf er einen Gitarrenthron mit Lichtern und Gitarrenhälsen."]
+];
 R["Gemischt"]=[];
 const cats=Object.keys(R);
 
@@ -204,7 +226,7 @@ function start(c){
   tabs.querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",b.dataset.c===c));
   showBest();render();
 }
-function showBest(){const b=store("jens-best-"+cat);bestEl.textContent=b?"Bester Stand in dieser Runde: "+b+" von 8":""}
+function showBest(){const b=store("jens-best-"+cat);bestEl.textContent=b?"Bester Stand in dieser Runde: "+b+" von "+qs.length:""}
 function render(){
   const q=qs[idx];
   box.innerHTML=`<div class="qtop"><span>${cat} · Frage ${idx+1} von ${qs.length}</span><span>Punkte: ${score}</span></div>
@@ -225,8 +247,9 @@ function answer(i){
 }
 function finish(){
   const old=+(store("jens-best-"+cat)||0);if(score>old)store("jens-best-"+cat,score);
-  const msg=score===8?"Volle Punktzahl. Du solltest Liner Notes schreiben.":score>=6?"Starke Runde, echter Plattensammler.":score>=4?"Solide. Die Geschichten kennst du jetzt.":"Jetzt weißt du einiges mehr. Nochmal?";
-  box.innerHTML=`<div class="end"><div class="big">${score} / 8</div><p>${msg}</p>
+  const n=qs.length,r=score/n;
+  const msg=r===1?"Volle Punktzahl. Du solltest Liner Notes schreiben.":r>=.75?"Starke Runde, echter Plattensammler.":r>=.5?"Solide. Die Geschichten kennst du jetzt.":"Jetzt weißt du einiges mehr. Nochmal?";
+  box.innerHTML=`<div class="end"><div class="big">${score} / ${n}</div><p>${msg}</p>
   <div class="qnav" style="justify-content:center"><button class="btn" id="again">Runde neu mischen</button><button class="btn alt" id="other">Nächste Runde</button></div></div>`;
   showBest();document.getElementById("again").focus({preventScroll:true});
 }
@@ -255,7 +278,7 @@ document.getElementById("ncheck").addEventListener("click",()=>{
 document.getElementById("nreset").addEventListener("click",nbuild);
 nbuild();
 
-const T=[["1951","„Rocket 88“: ein kaputter Verstärker wird zum Sound."],["1954","Die Fender Stratocaster kommt auf den Markt."],["1962","Jim Marshall baut seinen ersten Verstärker."],["1964","Die Kinks schlitzen einen Lautsprecher auf: „You Really Got Me“."],["1969","Woodstock. Hendrix spielt am Montagmorgen."],["1971","Das Casino in Montreux brennt, „Smoke on the Water“ entsteht."],["1981","MTV startet mit „Video Killed the Radio Star“."],["1982","Die ersten CDs kommen in Japan in den Handel."],["1989","Nirvana veröffentlicht „Bleach“ bei Sub Pop."],["1990","Erstes Wacken Open Air vor ein paar hundert Leuten."],["1991","„Ten“ und „Nevermind“ erscheinen, Grunge wird Weltmusik."],["1995","Das erste Foo-Fighters-Album, fast komplett von Dave Grohl allein."],["2006","Arctic Monkeys: das damals am schnellsten verkaufte Debüt Großbritanniens."],["2013","Metallica spielt in der Antarktis, mit Kopfhörern fürs Publikum."]];
+const T=[["1951","„Rocket 88“: ein kaputter Verstärker wird zum Sound."],["1954","Die Fender Stratocaster kommt auf den Markt."],["1962","Jim Marshall baut seinen ersten Verstärker."],["1964","Die Kinks schlitzen einen Lautsprecher auf: „You Really Got Me“. In Emden stehen Otto und die Rustlers zum ersten Mal auf der Bühne."],["1967","Insterburg & Co gründen sich, mit Karl Dall aus Emden."],["1969","Woodstock. Hendrix spielt am Montagmorgen."],["1971","Das Casino in Montreux brennt, „Smoke on the Water“ entsteht."],["1981","MTV startet mit „Video Killed the Radio Star“."],["1982","Die ersten CDs kommen in Japan in den Handel."],["1989","Nirvana veröffentlicht „Bleach“ bei Sub Pop."],["1987","Fury in the Slaughterhouse gründen sich in Hannover."],["1990","Erstes Wacken Open Air vor ein paar hundert Leuten."],["1991","„Ten“ und „Nevermind“ erscheinen, Grunge wird Weltmusik."],["1995","Das erste Foo-Fighters-Album, fast komplett von Dave Grohl allein."],["2001","In Halberstadt beginnt ein Orgelstück, das bis 2640 dauern soll."],["2006","Arctic Monkeys: das damals am schnellsten verkaufte Debüt Großbritanniens."],["2011","RAZZ gründen sich in Twist. Plattsounds startet als plattdeutscher Bandwettbewerb."],["2013","Metallica spielt in der Antarktis, mit Kopfhörern fürs Publikum."],["2023","In Lathen steigt das erste „Nicht ganz nüchtern“ Festival, noch privat mit vier Bands."]];
 document.getElementById("tl").innerHTML=T.map(t=>`<li><b>${t[0]}</b><span>${t[1]}</span></li>`).join("");
 
 const F=shuffle(cats.filter(c=>c!=="Gemischt").flatMap(c=>R[c].map(q=>q[3])));let fi=0;
